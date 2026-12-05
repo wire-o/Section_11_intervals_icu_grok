@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-05T17:45:37.631827",
+    "last_updated": "2026-12-05T23:31:36.322885",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.86"
@@ -235,7 +235,7 @@
       "respiration": 18.0,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 17273,
+      "steps": 20734,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -376,10 +376,8 @@
     },
     "phase_detection": {
       "phase": "Base",
-      "confidence": "medium",
-      "reason_codes": [
-        "NO_PLANNED_WORKOUTS"
-      ],
+      "confidence": "high",
+      "reason_codes": [],
       "basis": {
         "stream_1": {
           "ctl_slope": -0.73,
@@ -388,12 +386,12 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": null,
+          "planned_tss_delta": 1.75,
           "hard_sessions_planned": 0,
           "race_proximity": 35,
-          "next_week_load": null,
-          "plan_coverage_current_week": 0.0,
-          "plan_coverage_next_week": 0.0
+          "next_week_load": 1.84,
+          "plan_coverage_current_week": 0.2,
+          "plan_coverage_next_week": 1.4
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -404,9 +402,7 @@
       "dossier_agreement": null
     },
     "phase_detected": "Base",
-    "phase_triggers": [
-      "NO_PLANNED_WORKOUTS"
-    ],
+    "phase_triggers": [],
     "seasonal_context": "Off-season / Transition",
     "benchmark_indoor": {
       "current_ftp": null,
@@ -428,7 +424,7 @@
     "p_max": 353,
     "power_model_source": "wellness.sportInfo",
     "vo2max": 53.0,
-    "calculation_timestamp": "2026-12-05T17:45:37.491127",
+    "calculation_timestamp": "2026-12-05T23:31:36.321399",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -1056,7 +1052,7 @@
       "respiration": 18.0,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 17273,
+      "steps": 20734,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1068,6 +1064,102 @@
     }
   ],
   "planned_workouts": [
+    {
+      "id": 164663281,
+      "date": "2026-12-06",
+      "name": "Longjogg (easy)",
+      "type": "WORKOUT",
+      "sport_type": "TrailRun",
+      "planned_tss": 78,
+      "duration_hours": 1.25,
+      "duration_formatted": "1h15m",
+      "workout_summary": null,
+      "description": "Easy long run. HR below about 150, flat terrain. Cut to 50-60 min if HRV is low or the legs feel heavy after the race.\n\n- 75m Z2 HR"
+    },
+    {
+      "id": 164663282,
+      "date": "2026-12-07",
+      "name": "Vibes Fitness",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": 15,
+      "duration_hours": 0.42,
+      "duration_formatted": "25m",
+      "workout_summary": null,
+      "description": "Strength 25 min with ankle, calf and heel work.\n\n- 25m 50%"
+    },
+    {
+      "id": 164663283,
+      "date": "2026-12-08",
+      "name": "Trailrun Z1",
+      "type": "WORKOUT",
+      "sport_type": "TrailRun",
+      "planned_tss": 57,
+      "duration_hours": 0.92,
+      "duration_formatted": "55m",
+      "workout_summary": null,
+      "description": "Aerobic run, relaxed.\n\n- 55m Z2 HR"
+    },
+    {
+      "id": 164663284,
+      "date": "2026-12-09",
+      "name": "Vereinstraining",
+      "type": "WORKOUT",
+      "sport_type": "TrailRun",
+      "planned_tss": 62,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": null,
+      "description": "Club / technical orienteering, about 60 min, kept controlled.\n\n- 60m Z2 HR"
+    },
+    {
+      "id": 164663285,
+      "date": "2026-12-10",
+      "name": "Treshold-Intervalle 3 x 8'",
+      "type": "WORKOUT",
+      "sport_type": "TrailRun",
+      "planned_tss": 52,
+      "duration_hours": 0.92,
+      "duration_formatted": "55m",
+      "workout_summary": "15m | 3\u00d78m @156bpm / 2m rec | 10m",
+      "description": "Run only if HRV ratio is about 0.92 or higher and the legs feel fresh; otherwise swap for an easy run. Judge effort by HR, not watch power.\n\nWarmup\n- 15m Z1 HR\n\nMain Set 3x\n- 8m 95-98% LTHR\n- 2m 75% LTHR\n\nCooldown\n- 10m Z1 HR"
+    },
+    {
+      "id": 164663286,
+      "date": "2026-12-11",
+      "name": "Easy",
+      "type": "WORKOUT",
+      "sport_type": "TrailRun",
+      "planned_tss": 22,
+      "duration_hours": 0.63,
+      "duration_formatted": "38m",
+      "workout_summary": null,
+      "description": "Easy run, 35-40 min (or rest).\n\n- 38m Z1 HR"
+    },
+    {
+      "id": 164663287,
+      "date": "2026-12-12",
+      "name": "Easy cycling (optional)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 28,
+      "duration_hours": 0.83,
+      "duration_formatted": "50m",
+      "workout_summary": null,
+      "description": "Optional: easy cycling 45-60 min, or rest.\n\n- 50m Z1 HR"
+    },
+    {
+      "id": 164663288,
+      "date": "2026-12-13",
+      "name": "Longjogg",
+      "type": "WORKOUT",
+      "sport_type": "TrailRun",
+      "planned_tss": 94,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": null,
+      "description_preview": "Long run 85-95 min. HR below about 150, flat to rolling terrain.\n- 90m Z2 HR"
+    },
     {
       "id": 155298764,
       "date": "2027-01-09",
@@ -1082,12 +1174,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 0,
-    "success": 0,
-    "patternA": 0,
+    "attempted": 8,
+    "success": 1,
+    "patternA": 1,
     "patternB": 0,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 0
+    "bail_no_match": 7
   },
   "weekly_summary": {
     "total_training_hours": 4.69,
