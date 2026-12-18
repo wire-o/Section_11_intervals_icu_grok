@@ -1,37 +1,9 @@
 {
-  "generated_at": "2026-12-17T22:56:09.516080",
+  "generated_at": "2026-12-18T01:50:55.296056",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 8,
   "activities": [
-    {
-      "activity_id": "i220527002",
-      "date": "2026-12-09",
-      "type": "TrailRun",
-      "name": "P\u00fcmpelrunde",
-      "interval_summary": [
-        "1x 49m29s 138bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "2969s@138bpm81rpm",
-          "duration_secs": 2969,
-          "avg_hr": 138,
-          "max_hr": 152,
-          "avg_cadence": 81.19569,
-          "zone": 1
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1,
-          "avg_hr": 142,
-          "max_hr": 142,
-          "avg_cadence": 81.0,
-          "zone": 2
-        }
-      ]
-    },
     {
       "activity_id": "i220992058",
       "date": "2026-12-10",
