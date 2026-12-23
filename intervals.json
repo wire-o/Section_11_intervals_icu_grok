@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:17:34.618685",
+  "generated_at": "2026-12-23T20:47:43.357636",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 8,
@@ -1199,6 +1199,26 @@
           "avg_hr": 133,
           "max_hr": 136,
           "avg_cadence": 79.5,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i226983434",
+      "date": "2026-12-23",
+      "type": "Run",
+      "name": "Heim vom Vibes ",
+      "interval_summary": [
+        "1x 54m58s 135bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "3298s@135bpm81rpm",
+          "duration_secs": 3298,
+          "avg_hr": 135,
+          "max_hr": 145,
+          "avg_cadence": 81.17508,
           "zone": 1
         }
       ]
