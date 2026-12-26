@@ -1,37 +1,9 @@
 {
-  "generated_at": "2026-12-25T23:24:49.841313",
+  "generated_at": "2026-12-26T03:10:29.106313",
   "version": "3.86",
   "scan_hours": 72,
   "retention_days": 8,
   "activities": [
-    {
-      "activity_id": "i224146108",
-      "date": "2026-12-17",
-      "type": "TrailRun",
-      "name": "DL",
-      "interval_summary": [
-        "1x 1h8m 135bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "4081s@135bpm79rpm",
-          "duration_secs": 4081,
-          "avg_hr": 135,
-          "max_hr": 151,
-          "avg_cadence": 78.68227,
-          "zone": 1
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1,
-          "avg_hr": 137,
-          "max_hr": 137,
-          "avg_cadence": 81.0,
-          "zone": 1
-        }
-      ]
-    },
     {
       "activity_id": "i224534985",
       "date": "2026-12-18",
